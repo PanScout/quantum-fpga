@@ -32,3 +32,4 @@ build/
 
 # Compiled shared libraries
 *.so
+.venv/
